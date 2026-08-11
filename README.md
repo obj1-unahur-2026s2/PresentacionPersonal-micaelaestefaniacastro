@@ -4,10 +4,10 @@
 ## Presentación Personal
 
 ### Datos Personales
-- Mi nombre es:
-- Vivo en
+- Mi nombre es: Micaela Estefania Castro
+- Vivo en Ituzaingo
 
 
 ### Otra Información
-- Este es mi primer contacto con github
-- Tengo un gato que se llama Timoteol
+- Este es mi primer contacto con github efectivamente
+- Tengo dos caniches llamadas Negrita y Sarah
